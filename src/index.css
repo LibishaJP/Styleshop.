@@ -9,35 +9,37 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Custom Brand Colors */
-    --primary-gradient-start: 174 88% 44%; /* #0ed2c2 minty cyan */
-    --primary-gradient-end: 251 100% 62%; /* #5a3dff electric violet */
+    /* Custom Brand Colors - Updated Palette */
+    --primary-gradient-start: 316 52% 89%; /* #eebbd5 light pink */
+    --primary-gradient-end: 249 34% 47%; /* #2f284e dark purple */
     --accent: 330 100% 70%; /* #ff7ab6 vibrant pink */
-    --neutral-dark: 220 50% 8%; /* #0f1724 near-black navy */
-    --neutral-light: 220 33% 97%; /* #f7f9fc light bg */
+    --button-hover: 320 46% 92%; /* #f4d9e5 lighter pink */
+    --highlight: 253 29% 65%; /* #8e82c9 violet tint */
+    --neutral-dark: 249 34% 47%; /* #2f284e dark purple */
+    --neutral-light: 316 52% 97%; /* very light pink bg */
     --success: 170 77% 56%; /* #2dd4bf teal */
     --error: 0 79% 70%; /* #ff6b6b red */
 
     /* Semantic Colors */
-    --background: 220 33% 97%; /* neutral light */
-    --foreground: 220 50% 8%; /* neutral dark */
+    --background: 316 52% 97%; /* neutral light pink */
+    --foreground: 249 34% 47%; /* neutral dark purple */
 
     --card: 0 0% 100%;
-    --card-foreground: 220 50% 8%;
+    --card-foreground: 249 34% 47%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 50% 8%;
+    --popover-foreground: 249 34% 47%;
 
-    --primary: 174 88% 44%; /* primary gradient start */
-    --primary-foreground: 0 0% 100%;
+    --primary: 316 52% 89%; /* primary gradient start - light pink */
+    --primary-foreground: 249 34% 47%; /* dark purple text */
 
-    --secondary: 220 20% 95%;
-    --secondary-foreground: 220 50% 15%;
+    --secondary: 316 30% 95%;
+    --secondary-foreground: 249 34% 47%;
 
-    --muted: 220 15% 94%;
-    --muted-foreground: 220 8% 46%;
+    --muted: 316 20% 94%;
+    --muted-foreground: 249 20% 60%;
 
-    --accent-color: 330 100% 70%; /* vibrant pink */
+    --accent-color: 253 29% 65%; /* violet tint highlight */
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 79% 70%;
@@ -82,25 +84,25 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 220 50% 8%; /* neutral dark */
-    --foreground: 220 33% 97%; /* neutral light */
+    --background: 249 34% 12%; /* dark purple background */
+    --foreground: 316 52% 97%; /* light pink text */
 
-    --card: 220 45% 10%;
-    --card-foreground: 220 33% 97%;
+    --card: 249 34% 15%;
+    --card-foreground: 316 52% 97%;
 
-    --popover: 220 45% 10%;
-    --popover-foreground: 220 33% 97%;
+    --popover: 249 34% 15%;
+    --popover-foreground: 316 52% 97%;
 
-    --primary: 174 88% 44%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 316 52% 89%;
+    --primary-foreground: 249 34% 47%;
 
-    --secondary: 220 40% 15%;
-    --secondary-foreground: 220 33% 97%;
+    --secondary: 249 30% 20%;
+    --secondary-foreground: 316 52% 97%;
 
-    --muted: 220 35% 12%;
-    --muted-foreground: 220 15% 65%;
+    --muted: 249 25% 18%;
+    --muted-foreground: 316 30% 70%;
 
-    --accent-color: 330 100% 70%;
+    --accent-color: 253 29% 65%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 79% 70%;
