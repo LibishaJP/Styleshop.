@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { ShoppingCart, User, Search, Menu, Palette } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Link, useNavigate } from "react-router-dom";
 import { useState } from "react";
 
 interface HeaderProps {
@@ -12,7 +11,6 @@ interface HeaderProps {
 
 export const Header = ({ cartCount = 0, onMenuToggle }: HeaderProps) => {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const navigate = useNavigate();
 
   return (
     <motion.header
@@ -23,33 +21,31 @@ export const Header = ({ cartCount = 0, onMenuToggle }: HeaderProps) => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           {/* Logo & Brand */}
-          <Link to="/">
-            <motion.div 
-              className="flex items-center space-x-2"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-            >
-              <div className="flex items-center space-x-2">
-                <motion.div
-                  className="relative"
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-                >
-                  <Palette className="h-8 w-8 text-primary" />
-                  <div className="absolute inset-0 bg-gradient-primary rounded-full opacity-20 animate-pulse" />
-                </motion.div>
-                <h1 className="text-2xl font-heading font-bold gradient-text">
-                  PrintCraft
-                </h1>
-              </div>
-            </motion.div>
-          </Link>
+          <motion.div 
+            className="flex items-center space-x-2"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            <div className="flex items-center space-x-2">
+              <motion.div
+                className="relative"
+                animate={{ rotate: 360 }}
+                transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+              >
+                <Palette className="h-8 w-8 text-primary" />
+                <div className="absolute inset-0 bg-gradient-primary rounded-full opacity-20 animate-pulse" />
+              </motion.div>
+              <h1 className="text-2xl font-heading font-bold gradient-text">
+                PrintCraft
+              </h1>
+            </div>
+          </motion.div>
 
           {/* Navigation - Hidden on mobile */}
           <nav className="hidden md:flex items-center space-x-8">
             <NavLink href="/">Home</NavLink>
             <NavLink href="/catalog">Catalog</NavLink>
-            <NavLink href="/custom-design">Custom Design</NavLink>
+            <NavLink href="/custom">Custom Design</NavLink>
             <NavLink href="/about">About</NavLink>
           </nav>
 
@@ -74,22 +70,12 @@ export const Header = ({ cartCount = 0, onMenuToggle }: HeaderProps) => {
           {/* Action Buttons */}
           <div className="flex items-center space-x-4">
             {/* Mobile Search */}
-            <Button 
-              variant="ghost" 
-              size="icon" 
-              className="lg:hidden"
-              onClick={() => navigate('/search')}
-            >
+            <Button variant="ghost" size="icon" className="lg:hidden">
               <Search className="h-5 w-5" />
             </Button>
 
             {/* User Account */}
-            <Button 
-              variant="ghost" 
-              size="icon" 
-              className="relative"
-              onClick={() => navigate('/profile')}
-            >
+            <Button variant="ghost" size="icon" className="relative">
               <User className="h-5 w-5" />
             </Button>
 
@@ -98,12 +84,7 @@ export const Header = ({ cartCount = 0, onMenuToggle }: HeaderProps) => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              <Button 
-                variant="ghost" 
-                size="icon" 
-                className="relative"
-                onClick={() => navigate('/cart')}
-              >
+              <Button variant="ghost" size="icon" className="relative">
                 <ShoppingCart className="h-5 w-5" />
                 {cartCount > 0 && (
                   <motion.div
@@ -141,19 +122,18 @@ interface NavLinkProps {
 }
 
 const NavLink = ({ href, children }: NavLinkProps) => (
-  <Link to={href}>
+  <motion.a
+    href={href}
+    className="text-foreground/80 hover:text-foreground font-medium transition-colors relative"
+    whileHover={{ y: -1 }}
+    whileTap={{ y: 0 }}
+  >
+    {children}
     <motion.div
-      className="text-foreground/80 hover:text-foreground font-medium transition-colors relative"
-      whileHover={{ y: -1 }}
-      whileTap={{ y: 0 }}
-    >
-      {children}
-      <motion.div
-        className="absolute bottom-0 left-0 h-0.5 bg-gradient-primary"
-        initial={{ width: 0 }}
-        whileHover={{ width: "100%" }}
-        transition={{ duration: 0.2 }}
-      />
-    </motion.div>
-  </Link>
+      className="absolute bottom-0 left-0 h-0.5 bg-gradient-primary"
+      initial={{ width: 0 }}
+      whileHover={{ width: "100%" }}
+      transition={{ duration: 0.2 }}
+    />
+  </motion.a>
 );

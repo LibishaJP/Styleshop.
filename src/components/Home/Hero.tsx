@@ -1,111 +1,46 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Palette, Shirt, Star, Sparkles, ShoppingBag, Package } from "lucide-react";
+import { ArrowRight, Palette, Shirt, Star, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background to-primary/5">
-      {/* Floating Clothing Icons Background */}
-      <div className="absolute inset-0 pointer-events-none">
-        {/* T-Shirt floating across */}
+      {/* Animated Background Elements */}
+      <div className="absolute inset-0">
         <motion.div
-          className="absolute top-1/4 -left-16"
+          className="absolute top-20 left-10 w-20 h-20 bg-primary/10 rounded-full"
           animate={{
-            x: [0, window.innerWidth + 100],
-            y: [0, -30, 30, 0],
-            rotate: [0, 10, -5, 0],
-            opacity: [0, 0.3, 0.5, 0.3, 0]
+            y: [0, -20, 0],
+            rotate: [0, 180, 360],
           }}
           transition={{
-            duration: 25,
-            repeat: Infinity,
-            ease: "linear",
-            delay: 0
-          }}
-        >
-          <Shirt className="h-12 w-12 text-primary/30" />
-        </motion.div>
-
-        {/* Hoodie floating */}
-        <motion.div
-          className="absolute top-1/2 -left-16"
-          animate={{
-            x: [0, window.innerWidth + 100],
-            y: [0, 20, -20, 0],
-            rotate: [0, -8, 12, 0],
-            opacity: [0, 0.4, 0.6, 0.4, 0]
-          }}
-          transition={{
-            duration: 30,
-            repeat: Infinity,
-            ease: "linear",
-            delay: 8
-          }}
-        >
-          <Package className="h-16 w-16 text-highlight/40" />
-        </motion.div>
-
-        {/* Shopping Bag floating */}
-        <motion.div
-          className="absolute top-3/4 -left-16"
-          animate={{
-            x: [0, window.innerWidth + 100],
-            y: [0, -25, 15, 0],
-            rotate: [0, 15, -10, 0],
-            opacity: [0, 0.25, 0.4, 0.25, 0]
-          }}
-          transition={{
-            duration: 22,
-            repeat: Infinity,
-            ease: "linear",
-            delay: 15
-          }}
-        >
-          <ShoppingBag className="h-10 w-10 text-accent/35" />
-        </motion.div>
-
-        {/* Additional smaller icons */}
-        <motion.div
-          className="absolute top-1/6 -left-16"
-          animate={{
-            x: [0, window.innerWidth + 100],
-            y: [0, 10, -10, 0],
-            opacity: [0, 0.2, 0.3, 0.2, 0]
-          }}
-          transition={{
-            duration: 35,
-            repeat: Infinity,
-            ease: "linear",
-            delay: 20
-          }}
-        >
-          <Palette className="h-8 w-8 text-primary/25" />
-        </motion.div>
-
-        {/* Static decorative elements */}
-        <motion.div
-          className="absolute top-20 right-10 w-20 h-20 bg-primary/5 rounded-full"
-          animate={{
-            scale: [1, 1.1, 1],
-            opacity: [0.3, 0.5, 0.3]
-          }}
-          transition={{
-            duration: 4,
+            duration: 8,
             repeat: Infinity,
             ease: "easeInOut",
           }}
         />
         <motion.div
-          className="absolute bottom-32 left-16 w-16 h-16 bg-highlight/5 rounded-full"
+          className="absolute top-40 right-20 w-16 h-16 bg-accent/10 rounded-full"
           animate={{
-            scale: [1, 1.2, 1],
-            opacity: [0.2, 0.4, 0.2]
+            y: [0, 15, 0],
+            x: [0, -10, 0],
           }}
           transition={{
             duration: 6,
             repeat: Infinity,
             ease: "easeInOut",
-            delay: 2
+          }}
+        />
+        <motion.div
+          className="absolute bottom-20 left-1/4 w-24 h-24 bg-success/10 rounded-full"
+          animate={{
+            scale: [1, 1.2, 1],
+            rotate: [0, -90, 0],
+          }}
+          transition={{
+            duration: 10,
+            repeat: Infinity,
+            ease: "easeInOut",
           }}
         />
       </div>
