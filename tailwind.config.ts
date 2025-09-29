@@ -51,6 +51,8 @@ export default {
           DEFAULT: "hsl(var(--success-color))",
           foreground: "hsl(var(--success-foreground))",
         },
+        "button-hover": "hsl(var(--button-hover))",
+        highlight: "hsl(var(--highlight))",
         popover: {
           DEFAULT: "hsl(var(--popover))",
           foreground: "hsl(var(--popover-foreground))",
