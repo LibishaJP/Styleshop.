@@ -10,15 +10,17 @@ All colors MUST be HSL.
 @layer base {
   :root {
     /* Custom Brand Colors - Updated Palette */
-    --primary-gradient-start: 316 52% 89%; /* #eebbd5 light pink */
-    --primary-gradient-end: 249 34% 47%; /* #2f284e dark purple */
-    --accent: 330 100% 70%; /* #ff7ab6 vibrant pink */
-    --button-hover: 320 46% 92%; /* #f4d9e5 lighter pink */
-    --highlight: 253 29% 65%; /* #8e82c9 violet tint */
-    --neutral-dark: 249 34% 47%; /* #2f284e dark purple */
-    --neutral-light: 316 52% 97%; /* very light pink bg */
-    --success: 170 77% 56%; /* #2dd4bf teal */
-    --error: 0 79% 70%; /* #ff6b6b red */
+
+  --primary-gradient-start: 344 52% 65%; /* #cc6699 onion pink */
+  --primary-gradient-end: 249 34% 47%;   /* #2f284e dark purple */
+  --accent: 330 100% 70%;                /* #ff7ab6 vibrant pink */
+  --button-hover: 320 46% 82%;           /* slightly darker pink */
+  --highlight: 253 29% 65%;              /* #8e82c9 violet tint */
+  --neutral-dark: 249 34% 47%;           /* #2f284e dark purple */
+  --neutral-light: 344 45% 90%; /* soft onion pink background */
+  --success: 170 77% 56%;                /* #2dd4bf teal */
+  --error: 0 79% 70%;                    /* #ff6b6b red */
+
 
     /* Semantic Colors */
     --background: 316 52% 97%; /* neutral light pink */
@@ -85,7 +87,8 @@ All colors MUST be HSL.
 
   .dark {
     --background: 249 34% 12%; /* dark purple background */
-    --foreground: 316 52% 97%; /* light pink text */
+    --foreground: 344 52% 65%; /* #cc6699 onion pink text */
+
 
     --card: 249 34% 15%;
     --card-foreground: 316 52% 97%;
@@ -170,7 +173,7 @@ All colors MUST be HSL.
     padding: 2px;
     background: var(--gradient-primary);
     border-radius: inherit;
-    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#e1dede 0 0) content-box, linear-gradient(#d3d1d1 0 0);
     mask-composite: subtract;
   }
 }

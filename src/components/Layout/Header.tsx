@@ -39,7 +39,7 @@ export const Header = ({ cartCount = 0, onMenuToggle }: HeaderProps) => {
                   <div className="absolute inset-0 bg-gradient-primary rounded-full opacity-20 animate-pulse" />
                 </motion.div>
                 <h1 className="text-2xl font-heading font-bold gradient-text">
-                  PrintCraft
+                  Styleshop
                 </h1>
               </div>
             </motion.div>

@@ -1,8 +1,8 @@
-# PrintCraft - Custom Clothes Printing E-commerce Platform
+# Styleshop - Custom Clothes Printing E-commerce Platform
 
 A modern, fully-featured e-commerce frontend for custom clothes printing business, built with React, TypeScript, and Tailwind CSS. Features beautiful animations, interactive design tools, and a comprehensive admin dashboard.
 
-![PrintCraft Hero](src/assets/hero-image.jpg)
+![Styleshop Hero](src/assets/hero-image.jpg)
 
 ## 🚀 Features
 
@@ -107,7 +107,7 @@ A modern, fully-featured e-commerce frontend for custom clothes printing busines
 git clone <YOUR_GIT_URL>
 
 # Navigate to project directory
-cd printcraft
+cd Styleshop
 
 # Install dependencies
 npm install
@@ -212,4 +212,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**PrintCraft** - Transform your ideas into wearable art! 🎨👕✨
+**Styleshop** - Transform your ideas into wearable art! 🎨👕✨

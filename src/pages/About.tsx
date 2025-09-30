@@ -21,11 +21,11 @@ const About = () => {
             className="text-center mb-16"
           >
             <h1 className="text-4xl md:text-5xl font-heading font-bold mb-6">
-              About <span className="gradient-text">PrintCraft</span>
+              About <span className="gradient-text">Styleshop</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
               We're passionate about helping people express their creativity through custom apparel. 
-              Founded in 2020, PrintCraft has grown from a small startup to a leading platform for 
+              Founded in 2020, Styleshop has grown from a small startup to a leading platform for 
               custom clothing design and printing.
             </p>
           </motion.div>
@@ -72,15 +72,12 @@ const About = () => {
 
           {/* Story Section */}
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.6 }}
-            className="bg-card rounded-xl border p-8 lg:p-12"
+            
           >
             <h2 className="text-3xl font-heading font-bold text-center mb-8">Our Story</h2>
             <div className="prose prose-lg max-w-4xl mx-auto text-muted-foreground">
               <p>
-                PrintCraft was born from a simple idea: everyone should be able to turn their 
+                Styleshop was born from a simple idea: everyone should be able to turn their 
                 creative visions into reality. Our founders, frustrated by the limitations of 
                 existing custom printing services, set out to create a platform that would 
                 make custom apparel design accessible, affordable, and enjoyable.
@@ -88,7 +85,7 @@ const About = () => {
               <p>
                 Today, we've helped over 10,000 customers create more than 50,000 unique designs. 
                 From artists selling their work to businesses creating branded merchandise, 
-                from event organizers to individuals celebrating special moments, PrintCraft 
+                from event organizers to individuals celebrating special moments, Styleshop 
                 has become the go-to platform for custom apparel.
               </p>
               <p>

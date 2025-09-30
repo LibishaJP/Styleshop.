@@ -16,7 +16,7 @@ export const Footer = () => {
             <div className="flex items-center space-x-2">
               <Palette className="h-6 w-6 text-primary" />
               <h3 className="text-xl font-heading font-bold gradient-text">
-                PrintCraft
+                Styleshop
               </h3>
             </div>
             <p className="text-sm text-muted-foreground max-w-xs">
@@ -74,7 +74,7 @@ export const Footer = () => {
           >
             <h4 className="text-lg font-semibold">Contact</h4>
             <div className="space-y-3">
-              <ContactItem icon={Mail} text="hello@printcraft.com" />
+              <ContactItem icon={Mail} text="hello@Styleshop.com" />
               <ContactItem icon={Phone} text="+1 (555) 123-4567" />
               <ContactItem icon={MapPin} text="123 Design St, Creative City, CC 12345" />
             </div>
@@ -108,7 +108,7 @@ export const Footer = () => {
           className="border-t border-border mt-12 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0"
         >
           <p className="text-sm text-muted-foreground">
-            © 2024 PrintCraft. All rights reserved.
+            © 2024 Styleshop. All rights reserved.
           </p>
           <div className="flex space-x-6 text-sm">
             <FooterLink>Privacy Policy</FooterLink>

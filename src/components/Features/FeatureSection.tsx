@@ -58,7 +58,7 @@ export const FeatureSection = () => {
             viewport={{ once: true }}
             className="text-3xl md:text-4xl font-heading font-bold mb-4"
           >
-            Why Choose PrintCraft?
+            Why Choose Styleshop?
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}

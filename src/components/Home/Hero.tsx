@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Palette, Shirt, Star, Sparkles, ShoppingBag, Package } from "lucide-react";
+import { ArrowRight, Palette, Shirt, Star, ShoppingBag, Package } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export const Hero = () => {
@@ -126,8 +126,8 @@ export const Hero = () => {
               transition={{ delay: 0.2 }}
               className="inline-flex items-center space-x-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium"
             >
-              <Sparkles className="h-4 w-4" />
-              <span>Custom Design Studio</span>
+        
+          
             </motion.div>
 
             {/* Main Headline */}
